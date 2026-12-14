@@ -2,6 +2,7 @@ import {
   AppstoreOutlined,
   BarChartOutlined,
   BuildOutlined,
+  CreditCardOutlined,
   DashboardOutlined,
   SafetyCertificateOutlined,
   SettingOutlined,
@@ -115,6 +116,10 @@ export const MODULE_PAGES: Record<string, { path: string; label: string }[]> = {
 
   'company-info': [{ path: '/admin/company-info', label: 'Company Info' }],
 
+  'payment-transactions': [
+    { path: '/finance/payment-transactions', label: 'Payment Transactions' },
+  ],
+
   'customer-complaints': [{ path: '/quality/customer-complaints', label: 'Customer Complaints' }],
 
   // Two key shapes, both live. Deployments running the current registry send one
@@ -175,6 +180,7 @@ const ICONS: Record<string, ReactNode> = {
   // Production already has the wrench, so Maintenance gets a distinct glyph.
   tool: <BuildOutlined />,
   'check-circle': <SafetyCertificateOutlined />,
+  'credit-card': <CreditCardOutlined />,
   'bar-chart-2': <BarChartOutlined />,
 }
 

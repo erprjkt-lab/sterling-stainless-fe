@@ -153,6 +153,10 @@ const RejectionReviewDetail = lazy(() =>
 const RejectionReviewList = lazy(() =>
   loadProduction().then(m => ({ default: m.RejectionReviewList })),
 )
+const loadFinance = () => import('@/modules/finance')
+const PaymentTransactionList = lazy(() =>
+  loadFinance().then(m => ({ default: m.PaymentTransactionList })),
+)
 const loadQuality = () => import('@/modules/quality')
 const CustomerComplaintDetail = lazy(() =>
   loadQuality().then(m => ({ default: m.CustomerComplaintDetail })),
@@ -422,6 +426,8 @@ function App() {
                   path="/quality/customer-complaints/:id"
                   element={<CustomerComplaintDetail />}
                 />
+
+                <Route path="/finance/payment-transactions" element={<PaymentTransactionList />} />
 
                 <Route path="/admin/company-info" element={<CompanyInfo />} />
 
