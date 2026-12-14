@@ -190,11 +190,43 @@
   margin-bottom: 20px;
 }
 
-.cf-left-logo-img {
+.cf-left-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Navy + orange mark: a white tile keeps the navy gear legible on the dark panel. */
+.cf-left-logo-mark {
+  width: 42px;
   height: 42px;
-  width: auto;
-  object-fit: contain;
-  filter: brightness(0) invert(1) drop-shadow(0 2px 8px rgba(0, 160, 227, 0.4));
+  padding: 4px;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.cf-left-logo-name {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #ffffff;
+}
+
+.cf-left-logo-accent {
+  color: #ee6a2e;
+}
+
+.cf-tagline-pill {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 4px 12px;
+  border-radius: 4px;
+  background: #ee6a2e;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
 }
 
 .cf-status-pill {

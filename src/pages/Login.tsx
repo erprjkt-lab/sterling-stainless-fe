@@ -13,9 +13,9 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { getErrorMessage } from '@/api/client'
 import { useLogin } from '@/hooks/useAuth'
+import { BRAND_NAVY, BRAND_ORANGE } from '@/theme/brand'
 import type { LoginPayload } from '@/types/api/auth'
-import brandLogo from '@/assets/brand/01.png'
-import brandMark from '@/assets/brand/02.png'
+import brandMark from '@/assets/brand/sterling-mark.svg'
 import './Login.css'
 
 export const Login: FC = () => {
@@ -27,7 +27,7 @@ export const Login: FC = () => {
   const handleFinish = (values: LoginPayload) => {
     submitLogin(values, {
       onSuccess: () => {
-        message.success('Authenticated successfully. Welcome back to CoreFlow!')
+        message.success('Authenticated successfully. Welcome back to Sterling Stainless!')
         navigate('/', { replace: true })
       },
       onError: error => {
@@ -45,20 +45,8 @@ export const Login: FC = () => {
         <div style={{ marginTop: 12, lineHeight: 1.6, color: '#475569' }}>
           <p>
             Employee accounts and permission tokens are managed by your organization&apos;s
-            designated <strong>CoreFlow System Administrator</strong>.
+            <strong>Sterling Stainless</strong> system administrator.
           </p>
-          <div
-            style={{
-              background: '#F1F5F9',
-              padding: '10px 14px',
-              borderRadius: 8,
-              marginTop: 10,
-              fontSize: 13,
-            }}
-          >
-            <strong>IT Support:</strong>{' '}
-            <span style={{ color: '#00A0E3', fontWeight: 600 }}>support@coreflowtech.com</span>
-          </div>
         </div>
       ),
       okText: 'Close',
@@ -86,23 +74,23 @@ export const Login: FC = () => {
         {/* ==================================================================
             PART 1: LEFT BRAND & ENTERPRISE HIGHLIGHTS DECK
             ================================================================== */}
-        <section className="cf-part-brand" aria-label="CoreFlow Enterprise Info">
+        <section className="cf-part-brand" aria-label="Sterling Stainless">
           <div className="cf-brand-top">
             <div className="cf-brand-header-row">
-              <img src={brandLogo} alt="CoreFlow Tech" className="cf-left-logo-img" />
-              <div className="cf-status-pill">
-                <span className="cf-pulse-green" />
-                <span>Cloud v4.2 Active</span>
+              <div className="cf-left-logo">
+                <img src={brandMark} alt="" className="cf-left-logo-mark" />
+                <span className="cf-left-logo-name">
+                  Sterling <span className="cf-left-logo-accent">Stainless</span>
+                </span>
               </div>
             </div>
 
+            <span className="cf-tagline-pill">Precision Cast, Perfect Fit</span>
             <h1 className="cf-brand-headline">
-              Autonomous Operations for{' '}
-              <span className="cf-headline-accent">Modern Manufacturing</span>
+              Manufacturing <span className="cf-headline-accent">Stainless Steel</span> Castings
             </h1>
             <p className="cf-brand-description">
-              Unified digital control for production work centers, real-time stock velocity, and
-              first-article quality compliance.
+              Grades 410, 202, 304 &amp; 316 — from job card to dispatch, in one place.
             </p>
           </div>
 
@@ -156,8 +144,10 @@ export const Login: FC = () => {
 
           {/* Mobile Brand Row (only on narrow viewports) */}
           <div className="cf-mobile-brand-row">
-            <img src={brandLogo} alt="CoreFlow Tech" style={{ height: 36 }} />
-            <span style={{ fontSize: 11, fontWeight: 700, color: '#00A0E3' }}>ENTERPRISE ERP</span>
+            <img src={brandMark} alt="" style={{ height: 36 }} />
+            <span style={{ fontSize: 15, fontWeight: 700, color: BRAND_NAVY }}>
+              Sterling <span style={{ color: BRAND_ORANGE }}>Stainless</span>
+            </span>
           </div>
 
           {/* Right Header with Brand Mark */}
@@ -168,7 +158,7 @@ export const Login: FC = () => {
             </div>
 
             <div className="cf-auth-mark-box">
-              <img src={brandMark} alt="CoreFlow Mark" className="cf-auth-mark-img" />
+              <img src={brandMark} alt="Sterling Stainless" className="cf-auth-mark-img" />
             </div>
           </header>
 
@@ -248,7 +238,7 @@ export const Login: FC = () => {
           {/* Card Bottom Footer */}
           <footer className="cf-auth-footer">
             <span>Zero-Trust Enterprise Protocol</span>
-            <span>&copy; {new Date().getFullYear()} CoreFlow Tech</span>
+            <span>&copy; {new Date().getFullYear()} Sterling Stainless</span>
           </footer>
         </section>
       </main>

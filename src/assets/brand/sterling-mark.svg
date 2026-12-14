@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sterling Stainless">
+  <!-- Sterling Stainless mark: a gear holding a ladle of molten metal, pouring down. -->
+  <defs>
+    <linearGradient id="ss-melt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F9A23C"/>
+      <stop offset="1" stop-color="#EE5A24"/>
+    </linearGradient>
+  </defs>
+  <g fill="#34558B">
+    <circle cx="32" cy="25" r="17" fill="none" stroke="#34558B" stroke-width="4.5"/>
+    <g id="ss-tooth"><rect x="29" y="2" width="6" height="6" rx="1"/></g>
+    <use href="#ss-tooth" transform="rotate(45 32 25)"/>
+    <use href="#ss-tooth" transform="rotate(90 32 25)"/>
+    <use href="#ss-tooth" transform="rotate(135 32 25)"/>
+    <use href="#ss-tooth" transform="rotate(225 32 25)"/>
+    <use href="#ss-tooth" transform="rotate(270 32 25)"/>
+    <use href="#ss-tooth" transform="rotate(315 32 25)"/>
+  </g>
+  <circle cx="32" cy="25" r="12" fill="url(#ss-melt)"/>
+  <path d="M20.4 28 C25 25.5 29 30 33 28 C37 26 40.5 27 43.6 28.5 A12 12 0 0 1 20.4 28 Z" fill="#D9481C"/>
+  <path d="M27.5 35 C29.5 41 30.3 47 30.6 53 C26.5 55.5 21 57.5 17 61 L47 61 C43 57.5 37.5 55.5 33.4 53 C33.7 47 34.5 41 36.5 35 Z" fill="#EE6A2E"/>
+</svg>

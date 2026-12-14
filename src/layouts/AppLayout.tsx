@@ -35,9 +35,10 @@ import {
 import { useAppStore } from '@/store'
 import { usePermissionStore } from '@/store/permissionStore'
 import { useAuthStore } from '@/store/authStore'
+import { BRAND_ORANGE } from '@/theme/brand'
 import { SIDEBAR_BG, SIDEBAR_BORDER } from '@/theme/sidebar'
 import { FONT_DISPLAY } from '@/theme/typography'
-import brandMark from '@/assets/brand/02.png'
+import brandMark from '@/assets/brand/sterling-mark.svg'
 
 const { Header, Sider, Content } = Layout
 
@@ -178,8 +179,7 @@ export const AppLayout: FC = () => {
                   height: 30,
                   flexShrink: 0,
                   borderRadius: 8,
-                  background: 'rgba(0, 160, 227, 0.08)',
-                  border: '1px solid rgba(0, 160, 227, 0.25)',
+                  background: '#FFFFFF',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -188,7 +188,7 @@ export const AppLayout: FC = () => {
               >
                 <img
                   src={brandMark}
-                  alt="CoreFlow Tech"
+                  alt="Sterling Stainless"
                   style={{ width: '100%', height: '100%', objectFit: 'contain' }}
                 />
               </div>
@@ -203,7 +203,7 @@ export const AppLayout: FC = () => {
                     lineHeight: 1.2,
                   }}
                 >
-                  CoreFlow <span style={{ color: '#00A0E3' }}>Tech</span>
+                  Sterling <span style={{ color: BRAND_ORANGE }}>Stainless</span>
                 </Typography.Text>
                 <span
                   style={{
@@ -270,8 +270,7 @@ export const AppLayout: FC = () => {
                 height: 32,
                 flexShrink: 0,
                 borderRadius: 8,
-                background: 'rgba(0, 160, 227, 0.08)',
-                border: '1px solid rgba(0, 160, 227, 0.25)',
+                background: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -280,7 +279,7 @@ export const AppLayout: FC = () => {
             >
               <img
                 src={brandMark}
-                alt="CoreFlow Tech"
+                alt="Sterling Stainless"
                 style={{ width: '100%', height: '100%', objectFit: 'contain' }}
               />
             </div>
@@ -296,7 +295,7 @@ export const AppLayout: FC = () => {
                     lineHeight: 1.2,
                   }}
                 >
-                  CoreFlow <span style={{ color: '#00A0E3' }}>Tech</span>
+                  Sterling <span style={{ color: BRAND_ORANGE }}>Stainless</span>
                 </Typography.Text>
                 <span
                   style={{
@@ -355,11 +354,11 @@ export const AppLayout: FC = () => {
               <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
                 <img
                   src={brandMark}
-                  alt="CoreFlow"
+                  alt="Sterling Stainless"
                   style={{ width: 22, height: 22, objectFit: 'contain' }}
                 />
                 <Typography.Text style={{ fontWeight: 700, fontSize: 14 }}>
-                  CoreFlow <span style={{ color: '#00A0E3' }}>Tech</span>
+                  Sterling <span style={{ color: BRAND_ORANGE }}>Stainless</span>
                 </Typography.Text>
               </div>
             )}

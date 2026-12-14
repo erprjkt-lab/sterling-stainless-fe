@@ -1,6 +1,6 @@
 /**
  * CoreFlow Tech — Official Brand Color Palette
- * Derived directly from official vector logo assets (01.svg & 02.svg)
+ * (The CoreFlow logo assets these came from have been replaced by the Sterling Stainless mark.)
  *
  * Core Logo Colors:
  * - COREFLOW_CYAN: #00A0E3 (Signature Vibrant Cyan / Electric Azure)
@@ -14,6 +14,10 @@ export const COREFLOW_AZURE = '#0289C3'
 export const COREFLOW_TEAL_BLUE = '#02809E'
 export const COREFLOW_OCEAN_TEAL = '#017678'
 export const COREFLOW_CHARCOAL = '#2B2A29'
+
+/** Sterling Stainless logo colours (gear/wordmark navy, molten-metal orange). */
+export const BRAND_NAVY = '#34558B'
+export const BRAND_ORANGE = '#EE6A2E'
 
 /** Application primary interactive color (buttons, active tabs, focus states) */
 export const BRAND_PRIMARY = '#0289C3'
