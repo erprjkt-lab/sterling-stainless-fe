@@ -6,6 +6,8 @@ import { ErrorBoundary } from '@/components/ErrorBoundary'
 import './index.css'
 import App from './App.tsx'
 
+console.log('hello')
+
 // Master/reference data behind the app's dropdowns — items, parties, HR
 // lookups, locations, processes. It changes rarely and is never touched by a
 // transactional save, so it does not belong on the 10s transactional cadence:
